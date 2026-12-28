@@ -1,6 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
+<script>
+const SITE_GEOAPIFY_KEY = ""; // PASTE YOUR RESTRICTED GEOAPIFY API KEY BETWEEN THE QUOTATION MARKS.
+</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>2ETA.com — Your World in Minutes</title>
 <meta name="description" content="Explore the world by travel time. Free interactive maps, travel estimates, departure planning and meeting points.">
@@ -94,11 +97,6 @@
 <details><summary>Terms, safety and data attribution</summary><p>2ETA.com provides general planning and informational estimates only. Travel times, locations, route coverage, venue information and map data may be incomplete, outdated or unavailable. Straight-line estimates and circles are illustrative, not navigable routes or reachable areas. Road-based estimates do not guarantee real-time traffic, road access, safety, opening hours, accessibility or arrival time. Confirm current conditions, obey local rules, use official emergency services when needed and never interact with the website while driving.</p><p>Map display: <a href="https://openfreemap.org/">OpenFreeMap</a> © <a href="https://openmaptiles.org/">OpenMapTiles</a>, data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Mapping library: <a href="https://maplibre.org/">MapLibre</a>. Optional address, routing and place data: <a href="https://www.geoapify.com/">Powered by Geoapify</a> and its data sources. <a href="https://www.openstreetmap.org/fixthemap">Improve the map</a>. External navigation is provided by the selected provider. Provider names identify their services; no endorsement or affiliation is claimed. No guarantees of uninterrupted availability are made. External sources have their own terms and licenses.</p></details>
 <p class="copy">© <span id="year">2026</span> 2ETA.com. All rights in third-party data remain with their respective owners.</p></div></footer>
 <script>
-/* OPTIONAL OWNER SETUP: Replace the empty string with your domain-restricted Geoapify browser key.
-   Leave empty for map-only mode. This key is visible in public HTML — never publish a secret server key.
-   Free Geoapify plan currently offers 3,000 credits/day and 15-minute isolines.
-   Restrict the browser key to your approved 2eta.com and www.2eta.com origins/referrers. */
-const SITE_GEOAPIFY_KEY = "";
 document.addEventListener("DOMContentLoaded",()=>{
 "use strict";
 const $=id=>document.getElementById(id), EARTH=6371.0088, RAD=Math.PI/180;
